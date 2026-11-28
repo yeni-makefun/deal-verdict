@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Verdict — Juri Diskon Black Friday</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232fd67a'/%3E%3Ctext x='16' y='23' font-size='20' font-weight='bold' text-anchor='middle' fill='%2306130b'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Deal <span class="verdict-word">Verdict</span></h1>
+  <p>Juri diskon Black Friday &amp; Cyber Monday. Setiap deal dinilai dari harga yang benar-benar dicek di tokonya: diskon asli atau diskon palsu, skornya terlihat jelas.</p>
+</header>
+<main>
+  <section class="hero" id="hero" aria-label="Deal of the Day"></section>
+
+  <section class="controls" aria-label="Pencarian dan filter">
+    <input type="search" id="search" placeholder="Cari produk, toko, atau kategori…" aria-label="Cari deal">
+    <select id="category" aria-label="Filter kategori"></select>
+    <select id="store" aria-label="Filter toko"></select>
+    <select id="discount" aria-label="Diskon minimal">
+      <option value="">Diskon berapa pun</option>
+      <option value="20">Diskon ≥ 20%</option>
+      <option value="30">Diskon ≥ 30%</option>
+      <option value="40">Diskon ≥ 40%</option>
+      <option value="50">Diskon ≥ 50%</option>
+    </select>
+    <select id="sort" aria-label="Urutkan">
+      <option value="score">Urutkan: Skor tertinggi</option>
+      <option value="discount">Urutkan: Diskon terbesar</option>
+      <option value="savings">Urutkan: Hemat terbesar</option>
+      <option value="price-asc">Urutkan: Harga termurah</option>
+      <option value="price-desc">Urutkan: Harga termahal</option>
+    </select>
+    <label><input type="checkbox" id="real-only"> Hanya REAL DEAL</label>
+  </section>
+  <p id="count" aria-live="polite"></p>
+
+  <section class="grid" id="grid" aria-label="Daftar deal"></section>
+</main>
+<footer>
+  <p>Semua harga dibaca langsung di halaman toko atau sumber deal yang menyebut tokonya, pada 28 Nov 2026. Waktu cek tiap deal tercantum di kartunya. Harga bisa berubah di toko setelah dicek.</p>
+</footer>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
